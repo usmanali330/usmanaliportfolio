@@ -1,25 +1,13 @@
 <<<<<<< HEAD
-# Welcome to your Lovable project
+# Welcome to your Usman Web Forge project
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/145b1af8-f371-4a95-b986-35db85459992
+**URL**: https://usmanwebforge
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/145b1af8-f371-4a95-b986-35db85459992) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
 Follow these steps:
 
@@ -63,15 +51,15 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/145b1af8-f371-4a95-b986-35db85459992) and click on Share -> Publish.
+Simply open (https://usmanwebforge) and click on Share -> Publish.
 
-## Can I connect a custom domain to my Lovable project?
+## Can I connect a custom domain to my usmanaliportfolio project?
 
 Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Read more here: [Setting up a custom domain](https://docs.usmanaliportfolio.dev/tips-tricks/custom-domain#step-by-step-guide)
 =======
 # usmanaliportfolio
 🚀 This is my personal portfolio website built with modern web technologies including  React.js +Tailwind CSS.   It showcases my web development projects, skills, and contact information in a clean, responsive, and user-friendly design.   
