@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Portfolio Design System for Usman Ali */
+
+@layer base {
+  :root {
+    /* Tech-inspired color palette */
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    
+    /* Card system */
+    --card: 240 10% 7%;
+    --card-foreground: 0 0% 98%;
+    
+    /* Primary tech blue */
+    --primary: 200 98% 39%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 200 100% 50%;
+    
+    /* Secondary teal */
+    --secondary: 180 80% 35%;
+    --secondary-foreground: 0 0% 98%;
+    
+    /* Accent gold for cultural touch */
+    --accent: 45 93% 58%;
+    --accent-foreground: 240 10% 3.9%;
+    
+    /* Muted grays */
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 50%, hsl(var(--accent)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(240 10% 9%));
+    
+    /* Shadows with glow */
+    --shadow-glow: 0 20px 60px -15px hsl(var(--primary) / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.3);
+    
+    /* Border and inputs */
+    --border: 240 10% 15%;
+    --input: 240 10% 15%;
+    --ring: 200 98% 39%;
+    
+    /* Radius */
+    --radius: 0.75rem;
+    
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+  }
+}
+
+@layer components {
+  /* Hero button variant */
+  .btn-hero {
+    @apply bg-gradient-to-r from-primary to-secondary text-primary-foreground px-8 py-4 rounded-xl font-semibold hover:shadow-lg hover:shadow-primary/25 transition-all duration-300 hover:scale-105;
+  }
+  
+  /* Glow card */
+  .card-glow {
+    @apply bg-gradient-to-br from-card to-muted border border-border/50 backdrop-blur-sm hover:shadow-glow transition-all duration-500;
+  }
+  
+  /* Text gradient */
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent;
+  }
+  
+  /* Skill bar */
+  .skill-bar {
+    @apply h-2 bg-muted rounded-full overflow-hidden;
+  }
+  
+  .skill-progress {
+    @apply h-full bg-gradient-to-r from-primary to-secondary rounded-full transition-all duration-1000 ease-out;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
